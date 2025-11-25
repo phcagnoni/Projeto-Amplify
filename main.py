@@ -26,8 +26,8 @@ except ImportError:
     print(" python-dotenv não instalado. Usando variáveis de ambiente do sistema.")
 
 # Busca credenciais (primeiro .env, depois variáveis de ambiente do sistema)
-CLIENT_ID = "4ad9e5855e7f40c1be45cfb56de93cb8"
-CLIENT_SECRET = "af7f40c3649d46da8f95d0c63c12d055"
+CLIENT_ID = "CLIENT_ID"
+CLIENT_SECRET = "CLIENT_SECRET"
 
 # Valida se as credenciais foram configuradas
 if CLIENT_ID == "Inserir_Client_ID" or CLIENT_SECRET == "Inserir_Client_Secret":
